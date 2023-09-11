@@ -1,5 +1,18 @@
 Collections will be used for multiple different things on this theme. 
 
+
+# Filter
+
+Filter is created from collections.
+
+Create a collection, name it something like **Vessels** then add it to the nav here: 
+**Nav**: [https://admin.shopify.com/store/devon-liedtke/menus/242276663577](https://admin.shopify.com/store/devon-liedtke/menus/242276663577)
+
+1. Make sure it's a collection
+2. Make sure the collection has products in it, otherwise, it will display 0 and no products underneath 
+
+
+
 # Create a collection
 
 1. Go to the [collection page](https://admin.shopify.com/store/devon-liedtke/collections?selectedView=all)(https://admin.shopify.com/store/devon-liedtke/collections?selectedView=all)
