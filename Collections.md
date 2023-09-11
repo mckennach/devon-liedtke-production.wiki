@@ -8,7 +8,7 @@ Collections will be used for multiple different things on this theme.
 > Product tags | is equal to | tabletop
 > > This will add any product with the tag "tabletop" to the collection
 
-## Shop the look
+# Shop the look
 1. Follow the steps above to create a specific `Shop the Look` collection. Using tags and conditions can be very helpful, but manual also works!
 2. Once the collection is created and you want to add it to the shop landing page by following this.
 
