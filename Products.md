@@ -2,7 +2,8 @@
 
 Filter is created from collections.
 
-Create a collection, name it something like **Vessels** then add it to the nav here: [https://admin.shopify.com/store/devon-liedtke/menus/242276663577](https://admin.shopify.com/store/devon-liedtke/menus/242276663577)
+Create a collection, name it something like **Vessels** then add it to the nav here: 
+**Nav**: [https://admin.shopify.com/store/devon-liedtke/menus/242276663577](https://admin.shopify.com/store/devon-liedtke/menus/242276663577)
 
 1. Make sure it's a collection
 2. Make sure the collection has products in it, otherwise it will display 0 and no products underneath 
