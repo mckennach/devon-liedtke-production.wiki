@@ -2,35 +2,33 @@
 
 [Shopify Support](https://help.shopify.com/en)
 
-## Customers
-
 [Customers](https://help.shopify.com/en/manual/customers)
 
-## Online Store
+
 
 [Online Store](https://help.shopify.com/en/manual/online-store)
 
-## Orders
+
 
 [Orders](https://help.shopify.com/en/manual/orders)
 
-## Payments
+
 
 [Payments](https://help.shopify.com/en/manual/payments)
 
-## Products
+
 
 [Products](https://help.shopify.com/en/manual/products)
 
-## Sales Channels
+
 
 [Sales Channels](https://help.shopify.com/en/manual/online-sales-channels)
 
-## Shipping & Delivery
+
 
 [Shipping & Delivery](https://help.shopify.com/en/manual/shipping)
 
-## Your Account
+
 
 [Account Help](https://help.shopify.com/en/manual/your-account)
 
