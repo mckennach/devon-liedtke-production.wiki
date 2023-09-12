@@ -1,7 +1,7 @@
 
 # Header
 
-[Online Store] (https://admin.shopify.com/store/devon-liedtke/themes?appLoadId=a5998b07-bbba-4b93-a419-81c512545057) > [Themes](https://admin.shopify.com/store/devon-liedtke/themes?appLoadId=a5998b07-bbba-4b93-a419-81c512545057) > 
+[Online Store](https://admin.shopify.com/store/devon-liedtke/themes?appLoadId=a5998b07-bbba-4b93-a419-81c512545057) > [Themes](https://admin.shopify.com/store/devon-liedtke/themes?appLoadId=a5998b07-bbba-4b93-a419-81c512545057) > Customize
 
 ## Announcement Bar
 
