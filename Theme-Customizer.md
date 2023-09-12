@@ -45,10 +45,12 @@ This will update the Logo on The Edit blog pages
 
 
 
-***
-***
-***
-***
+
+* * *
+* * *
+* * *
+* * *
+
 
 
 
