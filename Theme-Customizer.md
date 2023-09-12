@@ -5,11 +5,15 @@
 
 ## Announcement Bar
 
+[Online Store](https://admin.shopify.com/store/devon-liedtke/themes?appLoadId=a5998b07-bbba-4b93-a419-81c512545057) > [Themes](https://admin.shopify.com/store/devon-liedtke/themes?appLoadId=a5998b07-bbba-4b93-a419-81c512545057) > Customize
+
 ### Enable Announcement Bar
 
 Checking this on will show the announcement bar. It won't show until it is saved, but this way you can adjust settings and keep old settings without deleting them.
 
 ## Header
+
+[Online Store](https://admin.shopify.com/store/devon-liedtke/themes?appLoadId=a5998b07-bbba-4b93-a419-81c512545057) > [Themes](https://admin.shopify.com/store/devon-liedtke/themes?appLoadId=a5998b07-bbba-4b93-a419-81c512545057) > Customize
 
 ### Menu
 
