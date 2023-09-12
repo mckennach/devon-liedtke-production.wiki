@@ -1,3 +1,7 @@
+# Your Account
+
+[Account Help](https://help.shopify.com/en/manual/your-account)
+
 # Useful Links
 
 Live link: [https://devonliedtke.com/](https://devonliedtke.com/)
