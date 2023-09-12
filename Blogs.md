@@ -1,4 +1,4 @@
-Online Store](https://admin.shopify.com/store/devon-liedtke/themes) > [Blog Posts](https://admin.shopify.com/store/devon-liedtke/articles)
+[Online Store](https://admin.shopify.com/store/devon-liedtke/themes) > [Blog Posts](https://admin.shopify.com/store/devon-liedtke/articles)
 
 # Manage Blogs
 
