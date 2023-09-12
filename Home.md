@@ -1,36 +1,26 @@
 # Shopify Help Links
 
-[Shopify Support](https://help.shopify.com/en)
+### [Shopify Support](https://help.shopify.com/en)
 
-[Customers](https://help.shopify.com/en/manual/customers)
+### [Account Help](https://help.shopify.com/en/manual/your-account)
 
+### [Customers](https://help.shopify.com/en/manual/customers)
 
+### [Discounts](https://help.shopify.com/en/manual/discounts)
 
-[Online Store](https://help.shopify.com/en/manual/online-store)
+### [Online Store](https://help.shopify.com/en/manual/online-store)
 
+### [Orders](https://help.shopify.com/en/manual/orders)
 
+### [Payments](https://help.shopify.com/en/manual/payments)
 
-[Orders](https://help.shopify.com/en/manual/orders)
+### [Products](https://help.shopify.com/en/manual/products)
 
+### [Sales Channels](https://help.shopify.com/en/manual/online-sales-channels)
 
-
-[Payments](https://help.shopify.com/en/manual/payments)
-
-
-
-[Products](https://help.shopify.com/en/manual/products)
-
-
-
-[Sales Channels](https://help.shopify.com/en/manual/online-sales-channels)
+### [Shipping & Delivery](https://help.shopify.com/en/manual/shipping)
 
 
-
-[Shipping & Delivery](https://help.shopify.com/en/manual/shipping)
-
-
-
-[Account Help](https://help.shopify.com/en/manual/your-account)
 
 
 
