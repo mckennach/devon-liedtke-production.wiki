@@ -1,4 +1,4 @@
-# Links
+# Useful Links
 
 Live link: [https://devonliedtke.com/](https://devonliedtke.com/)
 
