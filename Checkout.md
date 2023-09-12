@@ -1,0 +1,1 @@
+[Shopify Checkout Settings](https://help.shopify.com/en/manual/checkout-settings)
