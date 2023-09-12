@@ -4,7 +4,7 @@
 
 ## Customers
 
-[Customers](Customers Add customer profiles to your store and manage customer segments.)
+[Customers](https://help.shopify.com/en/manual/customers)
 
 ## Online Store
 
